@@ -78,37 +78,6 @@ Run the following command in terminal:
 streamlit run app.py
 ```
 
----
-
-# 🌐 Output
-
-After running the command, Streamlit will generate a local server link like this:
-
-```text
-Local URL: http://localhost:8501
-```
-
-Open the URL in your browser to use the application.
-
----
-
-# 📖 Example Prompt
-
-```text
-In the year 2050, robots started to colonize the asteroid belt, when suddenly they discovered
-```
-
----
-
-# 🎛️ Parameters Used
-
-| Parameter | Description |
-|----------|-------------|
-| max_new_tokens | Controls story length |
-| temperature | Controls creativity/randomness |
-| num_return_sequences | Number of generated outputs |
-
----
 
 # 🧠 Model Used
 
